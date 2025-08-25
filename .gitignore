@@ -1,0 +1,29 @@
+# Node
+node_modules
+dist
+npm-debug.log
+yarn-error.log
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+logs
+pids
+*.pid
+*.seed
+
+# Coverage
+coverage
+.nyc_output
+
+# IDEs
+.idea
+.vscode
+.DS_Store
+
+# Docker volumes
+pgdata/
