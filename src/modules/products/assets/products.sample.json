@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "title": "Faux Leather Jacket",
+    "price": 59.99,
+    "description": "Lightweight faux leather jacket for everyday wear.",
+    "category": "men's clothing",
+    "image": "https://via.placeholder.com/300x300.png?text=Jacket",
+    "rating": { "rate": 4.3, "count": 120 }
+  },
+  {
+    "id": 2,
+    "title": "Classic White Sneakers",
+    "price": 74.5,
+    "description": "Comfortable and stylish white sneakers.",
+    "category": "shoes",
+    "image": "https://via.placeholder.com/300x300.png?text=Sneakers",
+    "rating": { "rate": 4.6, "count": 340 }
+  },
+  {
+    "id": 3,
+    "title": "Cotton T-Shirt",
+    "price": 14.99,
+    "description": "100% cotton tee.",
+    "category": "men's clothing",
+    "image": "https://via.placeholder.com/300x300.png?text=T-Shirt",
+    "rating": { "rate": 4.1, "count": 88 }
+  },
+  {
+    "id": 4,
+    "title": "Wireless Headphones",
+    "price": 129.0,
+    "description": "Over-ear wireless headphones with noise isolation.",
+    "category": "electronics",
+    "image": "https://via.placeholder.com/300x300.png?text=Headphones",
+    "rating": { "rate": 4.5, "count": 500 }
+  },
+  {
+    "id": 5,
+    "title": "Sport Watch",
+    "price": 89.9,
+    "description": "Water-resistant sport watch with heart-rate monitor.",
+    "category": "electronics",
+    "image": "https://via.placeholder.com/300x300.png?text=Watch",
+    "rating": { "rate": 4.2, "count": 210 }
+  }
+]
